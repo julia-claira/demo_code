@@ -1,0 +1,37 @@
+{
+  "sample_doc_1_ff102345_baywatch_river.pdf": {
+    "predictions": [
+      4,
+      16
+    ],
+    "sentences": [
+      [
+        "Landslide debris above Bowlens Creek Rd.",
+        "Over the next day, Lynette visits every person in Portland that she can think of who might be able to part with thousands of dollars on short notice. Every stop on her journey tells us more about her. Lynette has part-time jobs at a bread factory, where she seems to be doing well, and as a waitress at a bar, where she’s reprimanded for always being late.",
+        "She’s also taking a college course in economics, and we see her getting in trouble with the professor for bringing Kenny to class. (Lynette tells the prof that her brother is “between facilities,” in such a way that we wonder if she’s telling the whole truth.) She’s also doing sex work on the side."
+      ],
+      [
+        "Then she visits her former roommate, Gloria (Julia Fox) a local politician’s side-piece who lives in his swanky apartment. Lynette once loaned Gloria $4000 years ago when she was in a crisis, and demands repayment. Gloria gives a list of weak, insulting justifications for not giving her the money, but gives Lynette a set of keys and asks her to stay there to watch for a package she’s expecting. This gives Lynette the means, motive, and opportunity to abscond with a safe in the master bedroom closet, which she assumes contains her money. Things get wilder from there.",
+        "This could have been a contrived and even cartoonish movie. Still, it always errs on the side of believability, recounting a series of encounters that are so frightening that the people who survived them will think about them for the rest of their lives, but that might not be considered important enough to warrant a local TV news story, or even a police investigation.",
+        "Don't climb over the fence when you are repairing it cause that's the law",
+        "Cody once got in serious trouble with the law because a woman asked him for help. It’s quite possible that Lynette has been in a similar situation before and has developed a sixth sense for individuals like Cody. The whole script is this efficient and suggestive."
+      ]
+    ]
+  },
+  "sample_doc_2": {
+    "predictions": [
+      12,
+      7
+    ],
+    "sentences": [
+      [
+        "The facility debris must be cleaned",
+        "Timber should be taken to dump"
+      ],
+      [
+        "The fish must be kept safe",
+        "Cover up the trails so they are nice"
+      ]
+    ]
+  }
+}

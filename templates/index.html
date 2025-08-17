@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ARA Need Category Predictions Viewer</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>ARA Need Category Predictions Viewer</h1>
+        <p class="muted">Load a document to predict need categories. The map is static for now.</p>
+      </header>
+
+      <div class="grid">
+        <section class="card">
+          <label for="docSelect">Select a file</label>
+          <select id="docSelect">
+            <option value="" selected disabled>Loading documents…</option>
+          </select>
+
+          <div id="content" style="margin-top:14px;">
+            <div class="subtle">Load a file.</div>
+          </div>
+        </section>
+
+        <section class="card">
+          <div id="map"></div>
+        </section>
+      </div>
+
+      <footer>This is for demo purposes only.</footer>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="{{ url_for('static', filename='app.js') }}"></script>
+  </body>
+</html>
